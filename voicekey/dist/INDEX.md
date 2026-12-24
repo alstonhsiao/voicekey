@@ -8,7 +8,8 @@
 | `env.local.example` | API key 範例（複製到 App Support 後改名 env.local） |
 | `VoiceKey-macOS-YYYYMMDD.zip` | 壓縮包（App + 說明 + example） |
 | `VoiceKey-macOS-YYYYMMDD.dmg` | 磁碟映像（含 /Applications 捷徑） |
-| `_dmg/` | 建 dmg 用暫存（可刪，下次 package 會重建） |
+| `VoiceKey-macOS-YYYYMMDD/` | 建 zip 用暫存（`make-distribution.sh` 產生，不進 git） |
+| `_dmg/` | 建 dmg 用暫存（可刪，下次執行 `make-distribution.sh` 會重建） |
 
 ## 產製流程
 

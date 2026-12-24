@@ -12,6 +12,11 @@
 | `ISSUES-xcode.md` | 待真人/跨機驗證項 |
 | `dist/INDEX.md` | 分發產物（zip/dmg/安裝說明） |
 | `build.sh` / `test.sh` / `package.sh` | 建置、測試、打包腳本 |
+| `setup-signing-cert.sh` | 建立或重用 self-signed 簽章憑證（⚠️ 強制換證後輔助使用要重新授權） |
+| `make-distribution.sh` | 把 Release `.app` 打成 zip/dmg，輸出到 `dist/` |
+| `project.yml` | xcodegen 設定（版本號、簽章 identity、target）；`*.xcodeproj` 由它產生，不進 git |
+| `VoiceKey/` | App 原始碼；內建設定與詞彙種子在 `VoiceKey/Resources/` |
+| `VoiceKeyTests/` | 單元測試；`LiveAPITests.swift` 會呼叫真實 API，預設跳過 |
 
 ## 這是什麼
 
