@@ -73,13 +73,8 @@
 | 🟡 改前必須先問使用者 | 高風險規則區（本檔 Always-On Rules、Key Architecture Decisions）、`docs/agent-operations.md` 的 Non-Negotiable Rules、`voicekey/VoiceKey/Resources/config.json`（模式與 prompt 定義，`NEED_REVIEW`：是否應納入三層詞彙檔） | 即使只是「精簡措辭」也要先問，不得擅自改寫或弱化 |
 | 🔵 只准追加，不准自行刪改 | `voicekey/TROUBLESHOOTING-xcode.md` 既有條目、各文件的 NEED_REVIEW 標記 | 新教訓往後追加；認為某條過時，追加「建議歸檔」標註並提報，不得直接刪。經使用者明確核准後，由 agent 執行歸檔搬移 |
 
-### troubleshooting 升格規則
-
-事故完整經過寫進 `voicekey/TROUBLESHOOTING-xcode.md`，符合條件才升格到本檔；完整規則見 `docs/agent-governance.md`。
-
-### 路徑檢查與瘦身協議
-
-例行維護時驗證本檔與各 INDEX.md 的路徑，troubleshooting 檔過大時提名歸檔；完整協議見 `docs/agent-governance.md`。
+- 事故經過寫進 `voicekey/TROUBLESHOOTING-xcode.md` 並附日期，不要寫進 Hub。
+- 升格、瘦身、路徑檢查在例行維護（promptB）時處理。
 
 ## Escalation & Review
 - `NEED_REVIEW`: conflicting specs, missing credentials, or potentially destructive changes.

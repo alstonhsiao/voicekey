@@ -2,7 +2,7 @@
 
 > 🔵 本檔為「只准追加」檔案：agent 不得自行刪改既有條目；
 > 認為某條過時，在該條目下追加「建議歸檔」標註。
-> 歸檔瘦身流程與升格規則見 Hub 文件「文件維護規則」。
+> 歸檔與升格在例行維護（promptB）時處理，需使用者核准。
 
 > **改名說明（2026-07-11）**：本 app 原名 WhisperVoice（目錄 approach-7-xcode）。因已不使用 Whisper（主力為 Grok STT），改名 VoiceKey。歷史文件與 git log 中的 WhisperVoice 均指本 app。bundle id 已改為 com.alston.VoiceKey，舊資料（App Support 詞彙檔、keychain、session DB）首次啟動自動遷移。
 
